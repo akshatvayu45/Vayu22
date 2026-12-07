@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Smart Campus</string>
+    <string name="campus_title">Smart Campus Management</string>
+    <string name="campus_subtitle">Sign in with your college account to continue</string>
+    <string name="university_footer">Bahra University, Shimla Hills</string>
+    <string name="role_admin">Admin</string>
+    <string name="role_teacher">Teacher</string>
+    <string name="role_student">Student</string>
+    <string name="sign_in">Sign in</string>
+    <string name="register">Register</string>
+    <string name="sign_out">Log out</string>
+    <string name="username_label">Username</string>
+    <string name="password_label">Password</string>
+    <string name="full_name_label">Full Name</string>
+    <string name="reg_no_label">Registration No. (optional)</string>
+    <string name="error_invalid_credentials">Invalid username or password.</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_manage">Manage</string>
+    <string name="nav_timetable">Timetable</string>
+    <string name="nav_classes">My Classes</string>
+    <string name="nav_attendance">Attendance</string>
+    <string name="nav_scan_qr">Scan QR</string>
+    <string name="nav_notices_reports">Notices</string>
+    <string name="cd_app_logo">Smart Campus emblem</string>
+    <string name="cd_qr_code">Live attendance QR code</string>
+    <string name="cd_close_dialog">Close</string>
+    <string name="cd_logout">Log out</string>
+</resources>

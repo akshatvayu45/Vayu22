@@ -1,0 +1,6 @@
+{
+  "name": "Smart Campus",
+  "description": "Smart Campus Management System with QR-Based Attendance, Timetable Clash Detection, Notices, and Reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
